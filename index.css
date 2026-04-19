@@ -1,0 +1,54 @@
+/* Write your code here. */
+
+.bg-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading {
+  font-family: 'Roboto';
+  font-size: 36px;
+  color: #0f172a;
+}
+
+.card {
+  width: 400px;
+  height: 40px;
+  padding: 10px;
+  color: #ffffff;
+  font-size: 24px;
+  font-family: 'Roboto';
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.info-bg {
+  background-color: #0b69ff;
+}
+
+.success-bg {
+  background-color: #2dca73;
+}
+
+.warning-bg {
+  background-color: #ffb800;
+}
+
+.error-bg {
+  background-color: #ff0b37;
+}
+
+.image {
+  height: 24px;
+  width: 24px;
+}
+
+.des {
+  font-family: 'Roboto';
+  font-size: 24px;
+  color: #ffffff;
+  margin-left: 5px;
+}
